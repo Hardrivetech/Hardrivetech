@@ -14,7 +14,7 @@ Hi, I’m QuantumByte 👋
 - [Carnage Engine](https://github.com/Driveby-Studios/CarnageEngine-Public) — Custom Proprietary, high-performance game engine built for Through the Eyes of Carnage.
 - [CiPhyxs](https://github.com/Driveby-Studios/CiPhyxs) — High-performance, open-source physics engine.
 - [KineticSync](https://github.com/Driveby-Studios/KineticSync) — high-velocity, engine-agnostic networking framework.
-- Through the Eyes of Carnage — First-person high-intensity action game.
+- [Through the Eyes of Carnage](https://github.com/Hardrivetech/ThroughTheEyesOfCaranage) — First-person high-intensity action game.
 
 ## 📌 Featured projects
 - [CiPhyxs](https://github.com/Driveby-Studios/CiPhyxs) — High-performance, open-source physics engine.
